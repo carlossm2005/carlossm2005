@@ -45,7 +45,7 @@ I also have a strong interest in **cloud computing (AWS)**, **containerization (
 
 ## Education & Certifications
 
-*  **BSc in Computer Science** – University of the People (in progress, 2028)
+*  **Systems Engineering** – Universidad de la Marina Mercante (UdeMM) (in progress, 2030)
 *  **IBM Full-Stack JavaScript Developer Certification** (2025)
 *  **AWS Cloud Solutions Architect Certification** (2025)
 
